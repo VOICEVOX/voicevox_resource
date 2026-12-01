@@ -57,7 +57,7 @@ https://tsumugi-official.studio.site/rule
 ## 雨晴はう
 
 雨晴はうの音声ライブラリを用いて生成した音声は、
-「VOICEVOX」のクレジットを記載し、利用規約に従って商用・非商用で利用可能です。
+「VOICEVOX:雨晴はう」とクレジットを記載すれば、商用・非商用で利用可能です。
 
 利用規約の詳細は以下をご確認ください。
 https://amehau.com/?page_id=225
